@@ -2,8 +2,9 @@
 "use strict";
 /* Cote SP (vitesse) de chaque joueur de la ligue, pour le simulateur : data/vitesses.js.
 
-   Source : le relevé quotidien des alignements PRO des 32 équipes fait par l'interface des Sharks
-   (github.com/merciermathieu5/Sharks, fichier data/rosters.json), lui-même tiré de ushl.ca.
+   Source : le relevé central quotidien des alignements PRO des 32 équipes
+   (github.com/merciermathieu5/ushl-releve, fichier data/rosters.json), lui-même tiré de ushl.ca.
+   Avant le 28 novembre 2026, ce fichier était lu dans l'interface des Sharks, qui ne le garde plus.
 
    Le simulateur prend d'abord la cote de la page des alignements récupérée avec chaque match (la plus à jour).
    Ce fichier sert quand elle manque : sommaire collé à la main, lien partagé, match d'exemple, joueur rappelé.
@@ -13,13 +14,13 @@
 
 const fs = require("fs"), path = require("path");
 
-const SOURCE = "https://raw.githubusercontent.com/merciermathieu5/Sharks/main/data/rosters.json";
+const SOURCE = "https://raw.githubusercontent.com/merciermathieu5/ushl-releve/main/data/rosters.json";
 const SORTIE = path.join(__dirname, "..", "data", "vitesses.js");
 const MIN_EQUIPES = 28, MIN_JOUEURS = 500;
 // même normalisation des noms que le simulateur (js/util.js)
 const norm = s => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toUpperCase().replace(/[^A-Z]/g, "");
 
-/* Relevé des Sharks → { releve, equipes: { CODE: { NOM: SP } } }, noms et équipes triés (différences lisibles dans git). */
+/* Relevé central → { releve, equipes: { CODE: { NOM: SP } } }, noms et équipes triés (différences lisibles dans git). */
 function cotes(releve) {
   const eq = releve && releve.equipes;
   if (!eq || typeof eq !== "object") throw new Error("relevé sans équipes");
@@ -57,7 +58,7 @@ async function lire(src) {
 async function main() {
   const src = process.argv[2] || SOURCE;
   const c = cotes(JSON.parse(await lire(src)));
-  const txt = fichier(c, /^https?:/i.test(src) ? src : "github.com/merciermathieu5/Sharks, data/rosters.json");
+  const txt = fichier(c, /^https?:/i.test(src) ? src : "github.com/merciermathieu5/ushl-releve, data/rosters.json");
   const avant = fs.existsSync(SORTIE) ? fs.readFileSync(SORTIE, "utf8") : "";
   // seules les cotes comptent : un relevé plus récent aux mêmes cotes ne réécrit pas le fichier
   const corps = s => s.replace(/^[\s\S]*?const VITESSES = \{"releve": [^,]*,/, "");
