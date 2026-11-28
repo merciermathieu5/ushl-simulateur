@@ -1,14 +1,14 @@
 name: Cotes de vitesse
 
 # Met à jour data/vitesses.js : la cote SP (vitesse) de chaque patineur de la ligue, d'après le relevé quotidien
-# des alignements fait par l'interface des Sharks (github.com/merciermathieu5/Sharks, data/rosters.json).
+# central des alignements (github.com/merciermathieu5/ushl-releve, data/rosters.json).
 #
 # Le simulateur s'en sert quand un match n'apporte pas sa page des alignements : sommaire collé à la main,
 # lien partagé, match d'exemple. Les matchs de la ligue gardent les cotes publiées avec leur simulation.
 # Rien n'est commité si les cotes n'ont pas changé. Un relevé illisible ou incomplet ne touche à rien.
 on:
   schedule:
-    - cron: '23 12 * * *'   # après le relevé des Sharks (11 h 50 UTC)
+    - cron: '23 12 * * *'   # après le relevé central du matin (vers 11 h 40 UTC)
   workflow_dispatch:
 
 permissions:

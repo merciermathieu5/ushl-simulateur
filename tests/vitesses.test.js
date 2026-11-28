@@ -1,5 +1,5 @@
 "use strict";
-// Cotes de vitesse (SP) : relevé de la ligue (data/vitesses.js, tiré du relevé des Sharks) et page des alignements du match.
+// Cotes de vitesse (SP) : relevé de la ligue (data/vitesses.js, tiré du relevé central ushl-releve) et page des alignements du match.
 const test = require("node:test"), assert = require("node:assert");
 const fs = require("fs"), path = require("path");
 const { load } = require("./load");
@@ -10,7 +10,7 @@ const DIR = path.join(__dirname, "fixtures", "auto", "finale-y21");
 const read = f => fs.readFileSync(path.join(DIR, f), "latin1");
 const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toUpperCase().replace(/[^A-Z]/g, "");
 
-test("relevé des Sharks : cotes SP par équipe, gardiens exclus, relevé incomplet refusé", () => {
+test("relevé central : cotes SP par équipe, gardiens exclus, relevé incomplet refusé", () => {
   const equipes = {};
   for (let i = 0; i < 30; i++) equipes["EQ" + String.fromCharCode(65 + i)] = { joueurs: Array.from({ length: 20 }, (_, j) => ({ nom: `Joueur ${String.fromCharCode(65 + i)}${String.fromCharCode(65 + j)}`, po: j === 0 ? "G" : "C", sp: 60 + j })) };
   const c = V.cotes({ genere: "2026-10-20T15:51:06.195Z", equipes });
