@@ -2,15 +2,15 @@
 window.USHL_AUTO={
  "v": 1,
  "saison": "USHL22",
- "maj": "2026-12-15T04:58:43.142Z",
+ "maj": "2026-12-17T07:44:25.518Z",
  "saisons": {
   "USHL22": {
    "base": "https://ushl.ca/ushl/menu_sim/USHL-pro/",
    "calendriers": {
     "USHL22Schedule.html": {
-     "lm": "Tue, 15 Dec 2026 03:10:37 GMT",
-     "joues": 459,
-     "restants": 885
+     "lm": "Thu, 17 Dec 2026 01:29:41 GMT",
+     "joues": 471,
+     "restants": 873
     }
    },
    "attente": {},
@@ -473,7 +473,19 @@ window.USHL_AUTO={
     {"id":"USHL22-456","t":"saison","r":0,"j":50,"no":456,"v":"TORONTO","l":"BOSTON","pv":1,"pl":2,"x":"OT","d":"mardi, déc 15 2026","tr":"exact","c":"2026-12-15T04:58:43.142Z","src":"data/auto/USHL22/USHL22-456.js"},
     {"id":"USHL22-457","t":"saison","r":0,"j":50,"no":457,"v":"DETROIT","l":"OTTAWA","pv":6,"pl":3,"x":"","d":"mardi, déc 15 2026","tr":"exact","c":"2026-12-15T04:58:43.142Z","src":"data/auto/USHL22/USHL22-457.js"},
     {"id":"USHL22-458","t":"saison","r":0,"j":50,"no":458,"v":"NASHVILLE","l":"MONTREAL","pv":2,"pl":1,"x":"","d":"mardi, déc 15 2026","tr":"exact","c":"2026-12-15T04:58:43.142Z","src":"data/auto/USHL22/USHL22-458.js"},
-    {"id":"USHL22-459","t":"saison","r":0,"j":50,"no":459,"v":"COLUMBUS","l":"BUFFALO","pv":4,"pl":3,"x":"","d":"mardi, déc 15 2026","tr":"exact","c":"2026-12-15T04:58:43.142Z","src":"data/auto/USHL22/USHL22-459.js"}
+    {"id":"USHL22-459","t":"saison","r":0,"j":50,"no":459,"v":"COLUMBUS","l":"BUFFALO","pv":4,"pl":3,"x":"","d":"mardi, déc 15 2026","tr":"exact","c":"2026-12-15T04:58:43.142Z","src":"data/auto/USHL22/USHL22-459.js"},
+    {"id":"USHL22-460","t":"saison","r":0,"j":51,"no":460,"v":"CHICAGO","l":"TORONTO","pv":7,"pl":4,"x":"","d":null,"tr":"approx","c":"2026-12-17T07:44:25.518Z","src":"data/auto/USHL22/USHL22-460.js"},
+    {"id":"USHL22-461","t":"saison","r":0,"j":51,"no":461,"v":"COLORADO","l":"TAMPABAY","pv":1,"pl":3,"x":"","d":null,"tr":"approx","c":"2026-12-17T07:44:25.518Z","src":"data/auto/USHL22/USHL22-461.js"},
+    {"id":"USHL22-462","t":"saison","r":0,"j":51,"no":462,"v":"VANCOUVER","l":"CAROLINA","pv":4,"pl":3,"x":"OT","d":null,"tr":"approx","c":"2026-12-17T07:44:25.518Z","src":"data/auto/USHL22/USHL22-462.js"},
+    {"id":"USHL22-463","t":"saison","r":0,"j":51,"no":463,"v":"CALGARY","l":"WASHINGTON","pv":5,"pl":4,"x":"OT","d":null,"tr":"approx","c":"2026-12-17T07:44:25.518Z","src":"data/auto/USHL22/USHL22-463.js"},
+    {"id":"USHL22-464","t":"saison","r":0,"j":51,"no":464,"v":"EDMONTON","l":"DETROIT","pv":5,"pl":2,"x":"","d":null,"tr":"approx","c":"2026-12-17T07:44:25.518Z","src":"data/auto/USHL22/USHL22-464.js"},
+    {"id":"USHL22-465","t":"saison","r":0,"j":51,"no":465,"v":"ST.LOUIS","l":"NASHVILLE","pv":3,"pl":6,"x":"","d":null,"tr":"approx","c":"2026-12-17T07:44:25.518Z","src":"data/auto/USHL22/USHL22-465.js"},
+    {"id":"USHL22-466","t":"saison","r":0,"j":51,"no":466,"v":"MINNESOTA","l":"COLUMBUS","pv":4,"pl":8,"x":"","d":null,"tr":"approx","c":"2026-12-17T07:44:25.518Z","src":"data/auto/USHL22/USHL22-466.js"},
+    {"id":"USHL22-467","t":"saison","r":0,"j":52,"no":467,"v":"ANAHEIM","l":"COLORADO","pv":6,"pl":2,"x":"","d":"jeudi, déc 17 2026","tr":"exact","c":"2026-12-17T07:44:25.518Z","src":"data/auto/USHL22/USHL22-467.js"},
+    {"id":"USHL22-468","t":"saison","r":0,"j":52,"no":468,"v":"LOSANGELES","l":"VANCOUVER","pv":8,"pl":2,"x":"","d":"jeudi, déc 17 2026","tr":"exact","c":"2026-12-17T07:44:25.518Z","src":"data/auto/USHL22/USHL22-468.js"},
+    {"id":"USHL22-469","t":"saison","r":0,"j":52,"no":469,"v":"SANJOSE","l":"CALGARY","pv":5,"pl":4,"x":"","d":"jeudi, déc 17 2026","tr":"exact","c":"2026-12-17T07:44:25.518Z","src":"data/auto/USHL22/USHL22-469.js"},
+    {"id":"USHL22-470","t":"saison","r":0,"j":52,"no":470,"v":"VEGAS","l":"EDMONTON","pv":3,"pl":2,"x":"","d":"jeudi, déc 17 2026","tr":"exact","c":"2026-12-17T07:44:25.518Z","src":"data/auto/USHL22/USHL22-470.js"},
+    {"id":"USHL22-471","t":"saison","r":0,"j":52,"no":471,"v":"SEATTLE","l":"MINNESOTA","pv":2,"pl":4,"x":"","d":"jeudi, déc 17 2026","tr":"exact","c":"2026-12-17T07:44:25.518Z","src":"data/auto/USHL22/USHL22-471.js"}
    ]
   }
  }
