@@ -2,15 +2,15 @@
 window.USHL_AUTO={
  "v": 1,
  "saison": "USHL22",
- "maj": "2026-12-17T07:44:25.518Z",
+ "maj": "2026-12-19T03:50:46.420Z",
  "saisons": {
   "USHL22": {
    "base": "https://ushl.ca/ushl/menu_sim/USHL-pro/",
    "calendriers": {
     "USHL22Schedule.html": {
-     "lm": "Thu, 17 Dec 2026 01:29:41 GMT",
-     "joues": 471,
-     "restants": 873
+     "lm": "Sat, 19 Dec 2026 02:07:55 GMT",
+     "joues": 488,
+     "restants": 856
     }
    },
    "attente": {},
@@ -485,7 +485,24 @@ window.USHL_AUTO={
     {"id":"USHL22-468","t":"saison","r":0,"j":52,"no":468,"v":"LOSANGELES","l":"VANCOUVER","pv":8,"pl":2,"x":"","d":"jeudi, déc 17 2026","tr":"exact","c":"2026-12-17T07:44:25.518Z","src":"data/auto/USHL22/USHL22-468.js"},
     {"id":"USHL22-469","t":"saison","r":0,"j":52,"no":469,"v":"SANJOSE","l":"CALGARY","pv":5,"pl":4,"x":"","d":"jeudi, déc 17 2026","tr":"exact","c":"2026-12-17T07:44:25.518Z","src":"data/auto/USHL22/USHL22-469.js"},
     {"id":"USHL22-470","t":"saison","r":0,"j":52,"no":470,"v":"VEGAS","l":"EDMONTON","pv":3,"pl":2,"x":"","d":"jeudi, déc 17 2026","tr":"exact","c":"2026-12-17T07:44:25.518Z","src":"data/auto/USHL22/USHL22-470.js"},
-    {"id":"USHL22-471","t":"saison","r":0,"j":52,"no":471,"v":"SEATTLE","l":"MINNESOTA","pv":2,"pl":4,"x":"","d":"jeudi, déc 17 2026","tr":"exact","c":"2026-12-17T07:44:25.518Z","src":"data/auto/USHL22/USHL22-471.js"}
+    {"id":"USHL22-471","t":"saison","r":0,"j":52,"no":471,"v":"SEATTLE","l":"MINNESOTA","pv":2,"pl":4,"x":"","d":"jeudi, déc 17 2026","tr":"exact","c":"2026-12-17T07:44:25.518Z","src":"data/auto/USHL22/USHL22-471.js"},
+    {"id":"USHL22-472","t":"saison","r":0,"j":53,"no":472,"v":"UTAH","l":"LOSANGELES","pv":0,"pl":5,"x":"","d":null,"tr":"approx","c":"2026-12-19T03:50:46.420Z","src":"data/auto/USHL22/USHL22-472.js"},
+    {"id":"USHL22-473","t":"saison","r":0,"j":53,"no":473,"v":"DALLAS","l":"SANJOSE","pv":5,"pl":2,"x":"","d":null,"tr":"approx","c":"2026-12-19T03:50:46.420Z","src":"data/auto/USHL22/USHL22-473.js"},
+    {"id":"USHL22-474","t":"saison","r":0,"j":53,"no":474,"v":"PITTSBURGH","l":"ANAHEIM","pv":3,"pl":5,"x":"","d":null,"tr":"approx","c":"2026-12-19T03:50:46.420Z","src":"data/auto/USHL22/USHL22-474.js"},
+    {"id":"USHL22-475","t":"saison","r":0,"j":54,"no":475,"v":"NEWJERSEY","l":"DALLAS","pv":3,"pl":2,"x":"","d":"samedi, déc 19 2026","tr":"exact","c":"2026-12-19T03:50:46.420Z","src":"data/auto/USHL22/USHL22-475.js"},
+    {"id":"USHL22-476","t":"saison","r":0,"j":54,"no":476,"v":"NYRANGERS","l":"UTAH","pv":5,"pl":0,"x":"","d":"samedi, déc 19 2026","tr":"exact","c":"2026-12-19T03:50:46.420Z","src":"data/auto/USHL22/USHL22-476.js"},
+    {"id":"USHL22-477","t":"saison","r":0,"j":54,"no":477,"v":"OTTAWA","l":"PHILLY","pv":1,"pl":2,"x":"","d":"samedi, déc 19 2026","tr":"exact","c":"2026-12-19T03:50:46.420Z","src":"data/auto/USHL22/USHL22-477.js"},
+    {"id":"USHL22-478","t":"saison","r":0,"j":54,"no":478,"v":"FLORIDE","l":"WINNIPEG","pv":4,"pl":0,"x":"","d":"samedi, déc 19 2026","tr":"exact","c":"2026-12-19T03:50:46.420Z","src":"data/auto/USHL22/USHL22-478.js"},
+    {"id":"USHL22-479","t":"saison","r":0,"j":54,"no":479,"v":"CHICAGO","l":"VEGAS","pv":8,"pl":4,"x":"","d":"samedi, déc 19 2026","tr":"exact","c":"2026-12-19T03:50:46.420Z","src":"data/auto/USHL22/USHL22-479.js"},
+    {"id":"USHL22-480","t":"saison","r":0,"j":54,"no":480,"v":"ST.LOUIS","l":"SEATTLE","pv":4,"pl":2,"x":"","d":"samedi, déc 19 2026","tr":"exact","c":"2026-12-19T03:50:46.420Z","src":"data/auto/USHL22/USHL22-480.js"},
+    {"id":"USHL22-481","t":"saison","r":0,"j":54,"no":481,"v":"TAMPABAY","l":"ISLANDERS","pv":5,"pl":1,"x":"","d":"samedi, déc 19 2026","tr":"exact","c":"2026-12-19T03:50:46.420Z","src":"data/auto/USHL22/USHL22-481.js"},
+    {"id":"USHL22-482","t":"saison","r":0,"j":54,"no":482,"v":"TORONTO","l":"BOSTON","pv":3,"pl":2,"x":"","d":"samedi, déc 19 2026","tr":"exact","c":"2026-12-19T03:50:46.420Z","src":"data/auto/USHL22/USHL22-482.js"},
+    {"id":"USHL22-483","t":"saison","r":0,"j":54,"no":483,"v":"COLUMBUS","l":"MONTREAL","pv":5,"pl":4,"x":"","d":"samedi, déc 19 2026","tr":"exact","c":"2026-12-19T03:50:46.420Z","src":"data/auto/USHL22/USHL22-483.js"},
+    {"id":"USHL22-484","t":"saison","r":0,"j":54,"no":484,"v":"WASHINGTON","l":"BUFFALO","pv":3,"pl":2,"x":"","d":"samedi, déc 19 2026","tr":"exact","c":"2026-12-19T03:50:46.420Z","src":"data/auto/USHL22/USHL22-484.js"},
+    {"id":"USHL22-485","t":"saison","r":0,"j":54,"no":485,"v":"COLORADO","l":"CAROLINA","pv":4,"pl":1,"x":"","d":"samedi, déc 19 2026","tr":"exact","c":"2026-12-19T03:50:46.420Z","src":"data/auto/USHL22/USHL22-485.js"},
+    {"id":"USHL22-486","t":"saison","r":0,"j":54,"no":486,"v":"CALGARY","l":"DETROIT","pv":2,"pl":4,"x":"","d":"samedi, déc 19 2026","tr":"exact","c":"2026-12-19T03:50:46.420Z","src":"data/auto/USHL22/USHL22-486.js"},
+    {"id":"USHL22-487","t":"saison","r":0,"j":54,"no":487,"v":"MINNESOTA","l":"NASHVILLE","pv":0,"pl":7,"x":"","d":"samedi, déc 19 2026","tr":"exact","c":"2026-12-19T03:50:46.420Z","src":"data/auto/USHL22/USHL22-487.js"},
+    {"id":"USHL22-488","t":"saison","r":0,"j":54,"no":488,"v":"VANCOUVER","l":"EDMONTON","pv":4,"pl":5,"x":"OT","d":"samedi, déc 19 2026","tr":"exact","c":"2026-12-19T03:50:46.420Z","src":"data/auto/USHL22/USHL22-488.js"}
    ]
   }
  }
